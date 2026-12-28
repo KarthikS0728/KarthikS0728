@@ -24,12 +24,25 @@ I'm a Computer Science and Engineering student specializing in Cyber Security, i
 - Blockchain Technology
 - Problem Solving
 
+
 ## 🛠️ Skills & Technologies
 
-**Programming Languages**
-- C
-- Java
-- Python
+### Programming Languages & Web Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,py,html,css,js,react&perline=7" />
+</p>
+
+### Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=express,supabase,git,github,vscode&perline=5" />
+</p>
+
+<p align="center">
+  <i>Currently learning and improving through practical projects.</i>
+</p>
+
 
 **Development Technologies**
 - HTML, CSS, JavaScript
